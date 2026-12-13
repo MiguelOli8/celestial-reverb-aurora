@@ -36,8 +36,8 @@ Read it online:
 
 The PDF versions are in the download.
 
-## Please note
+## About
 
-This is an independent project. It is not made, endorsed or supported by Qu-Bit Electronix. You install it at your own risk; the firmware is provided "as is", without warranty of any kind.
+Celestial Reverb is an independent project, made with the Aurora SDK that Qu-Bit shares with the community. It has been tested thoroughly on the module, and you can always go back to the original firmware the same way you installed this one.
 
 The firmware includes third-party software (libDaisy and DaisySP by Electrosmith, and others), listed in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
