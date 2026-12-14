@@ -40,4 +40,6 @@ The PDF versions are in the download.
 
 Celestial Reverb is an independent project, made with the Aurora SDK that Qu-Bit shares with the community. It has been tested thoroughly on the module, and you can always go back to the original firmware the same way you installed this one.
 
+**How it was made.** I'm a programmer, working with SQL for database management, but not a C++ or DSP developer, so I wrote this firmware with the help of AI coding tools. The design, the choices and the sound are mine: every tank and every knob was tuned by ear on my own Aurora, one change at a time, and nothing went in before it worked on the module.
+
 The firmware includes third-party software (libDaisy and DaisySP by Electrosmith, and others), listed in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
