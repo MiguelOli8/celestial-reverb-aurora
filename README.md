@@ -3,7 +3,7 @@
 *Alternative firmware for the Qu-Bit Aurora, by Miguel Oliveira.*
 *Version 1.0, released on 13 December 2026.*
 
-![The eight tanks](manual/panels/oito-modos.png)
+![Celestial Reverb: 8 ambient reverbs for the Qu-Bit Aurora](images/celestial-reverb-version1_0-thumbnail.png)
 
 Celestial Reverb turns the Aurora into a reverb for ambient music: soft, wide, celestial tails.
 
